@@ -53,4 +53,3 @@ Para otimizar o tempo e manter a familiaridade com as regras de negócio constru
 *   **Charley:** Responsável pela criação das interfaces e integração dos fluxos de **Usuário** (telas de login, cadastro e perfil), **DLCs** e **Conquistas**.
 
 *   **João Pedro:** Responsável pela criação das interfaces e integração dos módulos principais do catálogo: **Jogo**, **Plataforma**, **Estúdio** e **Publisher**.
->>>>>>> 8770cbd84a38dc6583485c362acaf1769943e692
