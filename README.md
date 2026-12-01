@@ -1,22 +1,5 @@
-<<<<<<< HEAD
 # projeto_final_app
 
-A new Flutter project.
-
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-=======
 # Proposta de Projeto: App GamerCatalog
 
 ## Título
@@ -70,4 +53,3 @@ Para otimizar o tempo e manter a familiaridade com as regras de negócio constru
 *   **Charley:** Responsável pela criação das interfaces e integração dos fluxos de **Usuário** (telas de login, cadastro e perfil), **DLCs** e **Conquistas**.
 
 *   **João Pedro:** Responsável pela criação das interfaces e integração dos módulos principais do catálogo: **Jogo**, **Plataforma**, **Estúdio** e **Publisher**.
->>>>>>> 8770cbd84a38dc6583485c362acaf1769943e692
