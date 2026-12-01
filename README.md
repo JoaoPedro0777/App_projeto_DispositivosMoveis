@@ -1,9 +1,5 @@
-<<<<<<< HEAD
 # projeto_final_app
 
-A new Flutter project.
-
-## Getting Started
 # Proposta de Projeto: App GamerCatalog
 
 ## Título
